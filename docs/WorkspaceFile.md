@@ -13,6 +13,8 @@ Name | Type
 `fileName` | string
 `mimeType` | string
 `lastUpdateTime` | Date
+`contentMd5` | string
+`contentSha256` | string
 
 ## Example
 
@@ -27,6 +29,8 @@ const example = {
   "fileName": null,
   "mimeType": null,
   "lastUpdateTime": null,
+  "contentMd5": null,
+  "contentSha256": null,
 } satisfies WorkspaceFile
 
 console.log(example)

@@ -21,6 +21,9 @@ Name | Type
 `lastUpdateTime` | Date
 `executionType` | string
 `parentMessageId` | string
+`executionStartedTime` | Date
+`terminalTime` | Date
+`placement` | string
 
 ## Example
 
@@ -43,6 +46,9 @@ const example = {
   "lastUpdateTime": null,
   "executionType": null,
   "parentMessageId": null,
+  "executionStartedTime": null,
+  "terminalTime": null,
+  "placement": null,
 } satisfies ConversationMessage
 
 console.log(example)

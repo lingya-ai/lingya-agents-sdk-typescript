@@ -13,6 +13,9 @@ Name | Type
 `files` | [Array&lt;AiChatFileRef&gt;](AiChatFileRef.md)
 `planMode` | boolean
 `goalMode` | boolean
+`referenceConversations` | [Array&lt;ConversationReferenceInput&gt;](ConversationReferenceInput.md)
+`conversationGroupId` | number
+`clientMessageId` | string
 
 ## Example
 
@@ -27,6 +30,9 @@ const example = {
   "files": null,
   "planMode": null,
   "goalMode": null,
+  "referenceConversations": null,
+  "conversationGroupId": null,
+  "clientMessageId": null,
 } satisfies AiChatInput
 
 console.log(example)

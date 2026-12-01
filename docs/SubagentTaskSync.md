@@ -12,6 +12,8 @@ Name | Type
 `nextCursor` | string
 `pollingRequired` | boolean
 `hasUnreadTerminalResults` | boolean
+`collaborationChildren` | [Array&lt;CollaborationChildSummary&gt;](CollaborationChildSummary.md)
+`collaborationPollingRequired` | boolean
 
 ## Example
 
@@ -25,6 +27,8 @@ const example = {
   "nextCursor": null,
   "pollingRequired": null,
   "hasUnreadTerminalResults": null,
+  "collaborationChildren": null,
+  "collaborationPollingRequired": null,
 } satisfies SubagentTaskSync
 
 console.log(example)

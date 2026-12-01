@@ -11,6 +11,7 @@ Name | Type
 `query` | string
 `attachments` | [Array&lt;MediaAttachment&gt;](MediaAttachment.md)
 `executionType` | string
+`createdTime` | Date
 
 ## Example
 
@@ -23,6 +24,7 @@ const example = {
   "query": null,
   "attachments": null,
   "executionType": null,
+  "createdTime": null,
 } satisfies AiChatUserQueryBriefEvent
 
 console.log(example)

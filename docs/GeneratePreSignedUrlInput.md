@@ -12,6 +12,7 @@ Name | Type
 `contentMd5` | string
 `fileId` | number
 `sizeBytes` | number
+`metadata` | { [key: string]: any; }
 
 ## Example
 
@@ -25,6 +26,7 @@ const example = {
   "contentMd5": null,
   "fileId": null,
   "sizeBytes": null,
+  "metadata": null,
 } satisfies GeneratePreSignedUrlInput
 
 console.log(example)

@@ -136,7 +136,7 @@ test('真实服务覆盖契约中的全部契约接口', { timeout: 240_000 }, a
     }
 
     const published = await publishedEndpoints();
-    assert.equal(seen.size, 64);
+    assert.equal(seen.size, published.length);
     assert.deepEqual([...seen].sort(), published.sort());
 });
 

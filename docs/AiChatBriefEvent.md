@@ -11,6 +11,7 @@ Name | Type
 `query` | string
 `attachments` | [Array&lt;MediaAttachment&gt;](MediaAttachment.md)
 `executionType` | string
+`createdTime` | Date
 `level` | string
 `warning` | string
 `message` | string
@@ -31,12 +32,15 @@ Name | Type
 `serverNow` | Date
 `timeoutSeconds` | number
 `questionDetails` | string
+`steerMessageId` | string
+`referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
 `executionTimeMillis` | number
 `totalUsage` | [Usage](Usage.md)
 `messageContextUsageRatio` | number
 `contextWindowUsage` | [ConversationContextUsage](ConversationContextUsage.md)
 `artifacts` | [Array&lt;ArtifactInfo&gt;](ArtifactInfo.md)
 `nonFileArtifacts` | [Array&lt;WorkspaceNonFileArtifact&gt;](WorkspaceNonFileArtifact.md)
+`conflictPaths` | Array&lt;string&gt;
 `rawJson` | string
 
 ## Example
@@ -50,6 +54,7 @@ const example = {
   "query": null,
   "attachments": null,
   "executionType": null,
+  "createdTime": null,
   "level": null,
   "warning": null,
   "message": null,
@@ -70,12 +75,15 @@ const example = {
   "serverNow": null,
   "timeoutSeconds": null,
   "questionDetails": null,
+  "steerMessageId": null,
+  "referenceConversations": null,
   "executionTimeMillis": null,
   "totalUsage": null,
   "messageContextUsageRatio": null,
   "contextWindowUsage": null,
   "artifacts": null,
   "nonFileArtifacts": null,
+  "conflictPaths": null,
   "rawJson": null,
 } satisfies AiChatBriefEvent
 

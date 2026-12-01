@@ -14,6 +14,8 @@ Name | Type
 `contextWindowUsage` | [ConversationContextUsage](ConversationContextUsage.md)
 `artifacts` | [Array&lt;ArtifactInfo&gt;](ArtifactInfo.md)
 `nonFileArtifacts` | [Array&lt;WorkspaceNonFileArtifact&gt;](WorkspaceNonFileArtifact.md)
+`conflictPaths` | Array&lt;string&gt;
+`createdTime` | Date
 
 ## Example
 
@@ -29,6 +31,8 @@ const example = {
   "contextWindowUsage": null,
   "artifacts": null,
   "nonFileArtifacts": null,
+  "conflictPaths": null,
+  "createdTime": null,
 } satisfies AiChatEndBriefEvent
 
 console.log(example)

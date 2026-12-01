@@ -3,7 +3,7 @@
 // These facades bind channelId once so application code cannot accidentally sign a
 // request for a channel that differs from the client configuration.
 
-import { ConfigurationApi as GeneratedConfigurationApi, ChatApi as GeneratedChatApi, ConversationsApi as GeneratedConversationsApi, SQLApi as GeneratedSQLApi, MessagesApi as GeneratedMessagesApi, EventsApi as GeneratedEventsApi, InteractionsApi as GeneratedInteractionsApi, FilesApi as GeneratedFilesApi, KnowledgeApi as GeneratedKnowledgeApi, WorkspaceApi as GeneratedWorkspaceApi, type GetAgentsConfigRequest, type GetConversationConfigRequest, type CreateChatRequest, type ContinueChatRequest, type DeleteConversationRequest, type GetConversationSummaryRequest, type StreamChatEventsRequest, type ProbeEventStreamRequest, type InterruptConversationRequest, type CompactConversationRequest, type GetConversationContextUsageRequest, type ListConversationsRequest, type ListActiveConversationsRequest, type ListUnreadConversationsRequest, type QueryConversationActivitiesRequest, type MarkConversationReadRequest, type GetConversationStatsRequest, type GetConversationTitleRequest, type UpdateConversationTitleRequest, type UpdateConversationStatusRequest, type GetSqlQueryResultRequest, type GetSqlQueryChartDataRequest, type ExportSqlQueryResultRequest, type ListConversationMessagesRequest, type GetConversationMessageRequest, type ListConversationAsyncTasksRequest, type SyncConversationAsyncTasksRequest, type GetConversationAsyncTaskRequest, type ListConversationSubagentsRequest, type SyncConversationSubagentsRequest, type GetConversationSubagentRequest, type CancelConversationSubagentRequest, type GetConversationSubagentResultRequest, type CancelQueuedMessageRequest, type GetChatEventsRequest, type GetChatEventsBatchRequest, type ApprovePlanRequest, type GetPlanStatusRequest, type GetUserInputStatusRequest, type AnswerUserInputRequest, type CreatePreSignedUploadRequest, type ConfirmPreSignedUploadRequest, type CreateFileByContentMd5Request, type FileExistsByContentMd5Request, type GetConversationFilePreviewRequest, type GetPlanIntermediateFilePreviewRequest, type GetCitationMetadataBatchRequest, type GetCitationMetadataRequest, type ListWorkspaceArtifactsRequest, type GetWorkspaceFilePreviewRequest, type CreateOpenApiTokenRequest, type ListConversationGroupsRequest, type CreateConversationGroupRequest, type RenameConversationGroupRequest, type DeleteConversationGroupRequest, type MoveConversationToGroupRequest, type SyncConversationMessagesRequest, type GetMessagePlanStatusRequest, type GetGoalRequest, type EditGoalRequest, type GetGoalHistoryRequest, type PauseGoalRequest, type ResumeGoalRequest, type ClearGoalRequest } from './apis';
+import { ConfigurationApi as GeneratedConfigurationApi, ChatApi as GeneratedChatApi, ConversationsApi as GeneratedConversationsApi, SQLApi as GeneratedSQLApi, MessagesApi as GeneratedMessagesApi, EventsApi as GeneratedEventsApi, InteractionsApi as GeneratedInteractionsApi, FilesApi as GeneratedFilesApi, KnowledgeApi as GeneratedKnowledgeApi, WorkspaceApi as GeneratedWorkspaceApi, type GetAgentsConfigRequest, type GetConversationConfigRequest, type CreateChatRequest, type ContinueChatRequest, type DeleteConversationRequest, type GetConversationSummaryRequest, type StreamChatEventsRequest, type ProbeEventStreamRequest, type InterruptConversationRequest, type CompactConversationRequest, type GetConversationContextUsageRequest, type ListConversationsRequest, type ListActiveConversationsRequest, type ListUnreadConversationsRequest, type QueryConversationActivitiesRequest, type MarkConversationReadRequest, type GetConversationStatsRequest, type GetConversationTitleRequest, type UpdateConversationTitleRequest, type UpdateConversationStatusRequest, type GetSqlQueryResultRequest, type GetSqlQueryChartDataRequest, type ExportSqlQueryResultRequest, type ListConversationMessagesRequest, type GetConversationMessageRequest, type ListConversationAsyncTasksRequest, type SyncConversationAsyncTasksRequest, type GetConversationAsyncTaskRequest, type ListConversationSubagentsRequest, type SyncConversationSubagentsRequest, type GetConversationSubagentRequest, type CancelConversationSubagentRequest, type GetConversationSubagentResultRequest, type CancelQueuedMessageRequest, type UpdateQueuedMessageRequest, type GetChatEventsRequest, type GetChatEventsBatchRequest, type ApprovePlanRequest, type GetPlanStatusRequest, type GetUserInputStatusRequest, type AnswerUserInputRequest, type CreatePreSignedUploadRequest, type ConfirmPreSignedUploadRequest, type CreateFileByContentMd5Request, type FileExistsByContentMd5Request, type GetConversationFilePreviewRequest, type GetPlanIntermediateFilePreviewRequest, type GetCitationMetadataBatchRequest, type GetCitationMetadataRequest, type ListWorkspaceArtifactsRequest, type GetWorkspaceFilePreviewRequest, type CreateOpenApiTokenRequest, type ListConversationGroupsRequest, type CreateConversationGroupRequest, type RenameConversationGroupRequest, type DeleteConversationGroupRequest, type MoveConversationToGroupRequest, type SyncConversationMessagesRequest, type GetMessagePlanStatusRequest, type GetGoalRequest, type EditGoalRequest, type GetGoalHistoryRequest, type PauseGoalRequest, type ResumeGoalRequest, type ClearGoalRequest, type TranscribeSpeechRequest, type ListConversationSchedulesRequest, type GetConversationScheduleRequest, type UpdateConversationScheduleRequest, type ListConversationScheduleFiresRequest, type PauseConversationScheduleRequest, type ResumeConversationScheduleRequest, type CancelConversationScheduleRequest, type ListConversationReferenceCandidatesRequest, type GetConversationExecutionRequest, type GetCollaborationChildConversationRequest, type GetCollaborationChildEventsBatchRequest, type SyncCollaborationChildMessagesRequest, type ListWorkspaceFileVersionsRequest } from './apis';
 import { ChatStreamProbeEventFromJSON, type ChatStreamProbeEvent } from './models/ChatStreamProbeEvent';
 import { decodeAiChatBriefEvent, type AiChatBriefEvent } from './events';
 import { ApiError, execute, RequestScope, normalizeError, downloadResponse, type DownloadResponse, type RequestOptions } from './lifecycle';
@@ -115,6 +115,9 @@ export type GetConversationSubagentResultOptions = Omit<GetConversationSubagentR
 export type CancelQueuedMessageOptions = Omit<CancelQueuedMessageRequest, 'channelId' | 'conversationId' | 'messageId'> & RequestOptions;
 
 /** Query values and optional request headers that are not bound by the client. */
+export type UpdateQueuedMessageOptions = Omit<UpdateQueuedMessageRequest, 'channelId' | 'conversationId' | 'messageId' | 'agentQueueActionInput'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
 export type GetChatEventsOptions = Omit<GetChatEventsRequest, 'channelId'> & RequestOptions;
 
 /** Query values and optional request headers that are not bound by the client. */
@@ -203,6 +206,48 @@ export type ResumeGoalOptions = Omit<ResumeGoalRequest, 'channelId' | 'conversat
 
 /** Query values and optional request headers that are not bound by the client. */
 export type ClearGoalOptions = Omit<ClearGoalRequest, 'channelId' | 'conversationId' | 'agentGoalRefInput'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type TranscribeSpeechOptions = Omit<TranscribeSpeechRequest, 'channelId' | 'speechTranscriptionInput'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type ListConversationSchedulesOptions = Omit<ListConversationSchedulesRequest, 'channelId' | 'conversationId'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type GetConversationScheduleOptions = Omit<GetConversationScheduleRequest, 'channelId' | 'conversationId' | 'scheduleUk'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type UpdateConversationScheduleOptions = Omit<UpdateConversationScheduleRequest, 'channelId' | 'conversationId' | 'scheduleUk' | 'updateConversationScheduleInput'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type ListConversationScheduleFiresOptions = Omit<ListConversationScheduleFiresRequest, 'channelId' | 'conversationId' | 'scheduleUk'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type PauseConversationScheduleOptions = Omit<PauseConversationScheduleRequest, 'channelId' | 'conversationId' | 'scheduleUk' | 'pauseConversationScheduleInput'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type ResumeConversationScheduleOptions = Omit<ResumeConversationScheduleRequest, 'channelId' | 'conversationId' | 'scheduleUk' | 'resumeConversationScheduleInput'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type CancelConversationScheduleOptions = Omit<CancelConversationScheduleRequest, 'channelId' | 'conversationId' | 'scheduleUk' | 'cancelConversationScheduleInput'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type ListConversationReferenceCandidatesOptions = Omit<ListConversationReferenceCandidatesRequest, 'channelId'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type GetConversationExecutionOptions = Omit<GetConversationExecutionRequest, 'channelId' | 'conversationId'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type GetCollaborationChildConversationOptions = Omit<GetCollaborationChildConversationRequest, 'channelId' | 'conversationId' | 'childConversationId'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type GetCollaborationChildEventsBatchOptions = Omit<GetCollaborationChildEventsBatchRequest, 'channelId' | 'conversationId' | 'childConversationId' | 'aiChatEventsBatchInput'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type SyncCollaborationChildMessagesOptions = Omit<SyncCollaborationChildMessagesRequest, 'channelId' | 'conversationId' | 'childConversationId'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type ListWorkspaceFileVersionsOptions = Omit<ListWorkspaceFileVersionsRequest, 'channelId' | 'conversationId'> & RequestOptions;
 
 /** Generated APIs retained as an explicit compatibility escape hatch until 1.0. */
 export class AgentsLowLevelApis {
@@ -411,6 +456,16 @@ export class ChatApi {
         return execute(options, signal => this.delegate.clearGoal({ channelId: this.channelId, conversationId, agentGoalRefInput: input }, { signal }));
     }
 
+    /**
+     * 转写已上传音频 / Transcribe an uploaded audio file
+     *
+     * @param input - 转写已上传音频 / Transcribe an uploaded audio file 的强类型请求体。 / Typed request body for transcribeSpeech.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public transcribeSpeech(input: TranscribeSpeechRequest['speechTranscriptionInput'], options: TranscribeSpeechOptions = {}): ReturnType<GeneratedChatApi['transcribeSpeech']> {
+        return execute(options, signal => this.delegate.transcribeSpeech({ channelId: this.channelId, speechTranscriptionInput: input }, { signal }));
+    }
+
     public subscribeChatEvents(conversationId: string, input: StreamChatEventsRequest['aiChatStreamInput'], options: StreamChatEventsOptions = {}): ChatSubscription { return this.subscribe(conversationId, input, options); }
 }
 
@@ -458,7 +513,7 @@ export class ConversationsApi {
      * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
      */
     public listConversations(options: ListConversationsOptions = {}): ReturnType<GeneratedConversationsApi['listConversations']> {
-        return execute(options, signal => this.delegate.listConversations({ channelId: this.channelId, current: options.current, size: options.size, status: options.status, keyword: options.keyword, groupFilter: options.groupFilter, groupId: options.groupId }, { signal }));
+        return execute(options, signal => this.delegate.listConversations({ channelId: this.channelId, current: options.current, size: options.size, status: options.status, keyword: options.keyword, groupFilter: options.groupFilter, groupId: options.groupId, pinned: options.pinned }, { signal }));
     }
 
     /**
@@ -590,6 +645,108 @@ export class ConversationsApi {
      */
     public moveConversationToGroup(conversationId: MoveConversationToGroupRequest['conversationId'], input: MoveConversationToGroupRequest['updateConversationGroupInput'], options: MoveConversationToGroupOptions = {}): ReturnType<GeneratedConversationsApi['moveConversationToGroup']> {
         return execute(options, signal => this.delegate.moveConversationToGroup({ channelId: this.channelId, conversationId, updateConversationGroupInput: input }, { signal }));
+    }
+
+    /**
+     * 查询会话日程 / List conversation schedules
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param options - 查询参数与可选请求头。 / Query parameters and optional request headers.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public listConversationSchedules(conversationId: ListConversationSchedulesRequest['conversationId'], options: ListConversationSchedulesOptions = {}): ReturnType<GeneratedConversationsApi['listConversationSchedules']> {
+        return execute(options, signal => this.delegate.listConversationSchedules({ channelId: this.channelId, conversationId, page: options.page, size: options.size, includeTerminal: options.includeTerminal }, { signal }));
+    }
+
+    /**
+     * 读取日程详情 / Get a conversation schedule
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param scheduleUk - 字段 scheduleUk / schedule uk field。
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public getConversationSchedule(conversationId: GetConversationScheduleRequest['conversationId'], scheduleUk: GetConversationScheduleRequest['scheduleUk'], options: GetConversationScheduleOptions = {}): ReturnType<GeneratedConversationsApi['getConversationSchedule']> {
+        return execute(options, signal => this.delegate.getConversationSchedule({ channelId: this.channelId, conversationId, scheduleUk }, { signal }));
+    }
+
+    /**
+     * 编辑日程 / Update a conversation schedule
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param scheduleUk - 字段 scheduleUk / schedule uk field。
+     * @param input - 编辑日程 / Update a conversation schedule 的强类型请求体。 / Typed request body for updateConversationSchedule.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public updateConversationSchedule(conversationId: UpdateConversationScheduleRequest['conversationId'], scheduleUk: UpdateConversationScheduleRequest['scheduleUk'], input: UpdateConversationScheduleRequest['updateConversationScheduleInput'], options: UpdateConversationScheduleOptions = {}): ReturnType<GeneratedConversationsApi['updateConversationSchedule']> {
+        return execute(options, signal => this.delegate.updateConversationSchedule({ channelId: this.channelId, conversationId, scheduleUk, updateConversationScheduleInput: input }, { signal }));
+    }
+
+    /**
+     * 查询日程触发记录 / List schedule fire history
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param scheduleUk - 字段 scheduleUk / schedule uk field。
+     * @param options - 查询参数与可选请求头。 / Query parameters and optional request headers.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public listConversationScheduleFires(conversationId: ListConversationScheduleFiresRequest['conversationId'], scheduleUk: ListConversationScheduleFiresRequest['scheduleUk'], options: ListConversationScheduleFiresOptions = {}): ReturnType<GeneratedConversationsApi['listConversationScheduleFires']> {
+        return execute(options, signal => this.delegate.listConversationScheduleFires({ channelId: this.channelId, conversationId, scheduleUk, page: options.page, size: options.size }, { signal }));
+    }
+
+    /**
+     * 暂停日程 / Pause a conversation schedule
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param scheduleUk - 字段 scheduleUk / schedule uk field。
+     * @param input - 暂停日程 / Pause a conversation schedule 的强类型请求体。 / Typed request body for pauseConversationSchedule.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public pauseConversationSchedule(conversationId: PauseConversationScheduleRequest['conversationId'], scheduleUk: PauseConversationScheduleRequest['scheduleUk'], input: PauseConversationScheduleRequest['pauseConversationScheduleInput'], options: PauseConversationScheduleOptions = {}): ReturnType<GeneratedConversationsApi['pauseConversationSchedule']> {
+        return execute(options, signal => this.delegate.pauseConversationSchedule({ channelId: this.channelId, conversationId, scheduleUk, pauseConversationScheduleInput: input }, { signal }));
+    }
+
+    /**
+     * 恢复日程 / Resume a conversation schedule
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param scheduleUk - 字段 scheduleUk / schedule uk field。
+     * @param input - 恢复日程 / Resume a conversation schedule 的强类型请求体。 / Typed request body for resumeConversationSchedule.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public resumeConversationSchedule(conversationId: ResumeConversationScheduleRequest['conversationId'], scheduleUk: ResumeConversationScheduleRequest['scheduleUk'], input: ResumeConversationScheduleRequest['resumeConversationScheduleInput'], options: ResumeConversationScheduleOptions = {}): ReturnType<GeneratedConversationsApi['resumeConversationSchedule']> {
+        return execute(options, signal => this.delegate.resumeConversationSchedule({ channelId: this.channelId, conversationId, scheduleUk, resumeConversationScheduleInput: input }, { signal }));
+    }
+
+    /**
+     * 取消日程 / Cancel a conversation schedule
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param scheduleUk - 字段 scheduleUk / schedule uk field。
+     * @param input - 取消日程 / Cancel a conversation schedule 的强类型请求体。 / Typed request body for cancelConversationSchedule.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public cancelConversationSchedule(conversationId: CancelConversationScheduleRequest['conversationId'], scheduleUk: CancelConversationScheduleRequest['scheduleUk'], input: CancelConversationScheduleRequest['cancelConversationScheduleInput'], options: CancelConversationScheduleOptions = {}): ReturnType<GeneratedConversationsApi['cancelConversationSchedule']> {
+        return execute(options, signal => this.delegate.cancelConversationSchedule({ channelId: this.channelId, conversationId, scheduleUk, cancelConversationScheduleInput: input }, { signal }));
+    }
+
+    /**
+     * 查询可引用会话 / List referenceable conversations
+     *
+     * @param options - 查询参数与可选请求头。 / Query parameters and optional request headers.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public listConversationReferenceCandidates(options: ListConversationReferenceCandidatesOptions = {}): ReturnType<GeneratedConversationsApi['listConversationReferenceCandidates']> {
+        return execute(options, signal => this.delegate.listConversationReferenceCandidates({ channelId: this.channelId, currentConversationId: options.currentConversationId, query: options.query, limit: options.limit }, { signal }));
+    }
+
+    /**
+     * 读取执行状态 / Get conversation execution state
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public getConversationExecution(conversationId: GetConversationExecutionRequest['conversationId'], options: GetConversationExecutionOptions = {}): ReturnType<GeneratedConversationsApi['getConversationExecution']> {
+        return execute(options, signal => this.delegate.getConversationExecution({ channelId: this.channelId, conversationId }, { signal }));
     }
 
 }
@@ -770,6 +927,18 @@ export class MessagesApi {
     }
 
     /**
+     * 调整排队消息 / Update a queued message
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param messageId - 用户消息 ID；必须属于指定会话。 / User-message ID owned by the specified conversation.
+     * @param input - 调整排队消息 / Update a queued message 的强类型请求体。 / Typed request body for updateQueuedMessage.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public updateQueuedMessage(conversationId: UpdateQueuedMessageRequest['conversationId'], messageId: UpdateQueuedMessageRequest['messageId'], input: UpdateQueuedMessageRequest['agentQueueActionInput'], options: UpdateQueuedMessageOptions = {}): ReturnType<GeneratedMessagesApi['updateQueuedMessage']> {
+        return execute(options, signal => this.delegate.updateQueuedMessage({ channelId: this.channelId, conversationId, messageId, agentQueueActionInput: input }, { signal }));
+    }
+
+    /**
      * 增量同步消息 / Sync conversation messages
      *
      * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
@@ -778,6 +947,42 @@ export class MessagesApi {
      */
     public syncConversationMessages(conversationId: SyncConversationMessagesRequest['conversationId'], options: SyncConversationMessagesOptions = {}): ReturnType<GeneratedMessagesApi['syncConversationMessages']> {
         return execute(options, signal => this.delegate.syncConversationMessages({ channelId: this.channelId, conversationId, afterMessageId: options.afterMessageId, size: options.size }, { signal }));
+    }
+
+    /**
+     * 读取协作子会话 / Get a collaboration child conversation
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param childConversationId - 字段 childConversationId / child conversation id field。
+     * @param options - 查询参数与可选请求头。 / Query parameters and optional request headers.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public getCollaborationChildConversation(conversationId: GetCollaborationChildConversationRequest['conversationId'], childConversationId: GetCollaborationChildConversationRequest['childConversationId'], options: GetCollaborationChildConversationOptions = {}): ReturnType<GeneratedMessagesApi['getCollaborationChildConversation']> {
+        return execute(options, signal => this.delegate.getCollaborationChildConversation({ channelId: this.channelId, conversationId, childConversationId, current: options.current, size: options.size, orderBy: options.orderBy, orderDirection: options.orderDirection, orderNullHandling: options.orderNullHandling, keyword: options.keyword }, { signal }));
+    }
+
+    /**
+     * 批量读取协作子会话事件 / Get collaboration child events in batch
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param childConversationId - 字段 childConversationId / child conversation id field。
+     * @param input - 批量读取协作子会话事件 / Get collaboration child events in batch 的强类型请求体。 / Typed request body for getCollaborationChildEventsBatch.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public getCollaborationChildEventsBatch(conversationId: GetCollaborationChildEventsBatchRequest['conversationId'], childConversationId: GetCollaborationChildEventsBatchRequest['childConversationId'], input: GetCollaborationChildEventsBatchRequest['aiChatEventsBatchInput'], options: GetCollaborationChildEventsBatchOptions = {}): ReturnType<GeneratedMessagesApi['getCollaborationChildEventsBatch']> {
+        return execute(options, signal => this.delegate.getCollaborationChildEventsBatch({ channelId: this.channelId, conversationId, childConversationId, aiChatEventsBatchInput: input }, { signal }));
+    }
+
+    /**
+     * 增量同步协作子会话消息 / Sync collaboration child messages
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param childConversationId - 字段 childConversationId / child conversation id field。
+     * @param options - 查询参数与可选请求头。 / Query parameters and optional request headers.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public syncCollaborationChildMessages(conversationId: SyncCollaborationChildMessagesRequest['conversationId'], childConversationId: SyncCollaborationChildMessagesRequest['childConversationId'], options: SyncCollaborationChildMessagesOptions = {}): ReturnType<GeneratedMessagesApi['syncCollaborationChildMessages']> {
+        return execute(options, signal => this.delegate.syncCollaborationChildMessages({ channelId: this.channelId, conversationId, childConversationId, afterMessageId: options.afterMessageId, size: options.size }, { signal }));
     }
 
 }
@@ -1001,6 +1206,17 @@ export class WorkspaceApi {
      */
     public getWorkspaceFilePreview(conversationId: GetWorkspaceFilePreviewRequest['conversationId'], options: GetWorkspaceFilePreviewOptions): ReturnType<GeneratedWorkspaceApi['getWorkspaceFilePreview']> {
         return execute(options, signal => this.delegate.getWorkspaceFilePreview({ channelId: this.channelId, conversationId, path: options.path }, { signal }));
+    }
+
+    /**
+     * 查询工作区文件版本 / List workspace file versions
+     *
+     * @param conversationId - 会话 ID；必须属于当前外部用户。 / Conversation ID owned by the current external user.
+     * @param options - 查询参数与可选请求头。 / Query parameters and optional request headers.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public listWorkspaceFileVersions(conversationId: ListWorkspaceFileVersionsRequest['conversationId'], options: ListWorkspaceFileVersionsOptions): ReturnType<GeneratedWorkspaceApi['listWorkspaceFileVersions']> {
+        return execute(options, signal => this.delegate.listWorkspaceFileVersions({ channelId: this.channelId, conversationId, current: options.current, size: options.size, orderBy: options.orderBy, orderDirection: options.orderDirection, orderNullHandling: options.orderNullHandling, keyword: options.keyword, path: options.path, includeDeleted: options.includeDeleted }, { signal }));
     }
 
 }

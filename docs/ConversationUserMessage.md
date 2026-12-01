@@ -12,6 +12,7 @@ Name | Type
 `attachments` | [Array&lt;MediaAttachment&gt;](MediaAttachment.md)
 `executionType` | string
 `type` | string
+`referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
 `metadata` | { [key: string]: any; }
 
 ## Example
@@ -26,6 +27,7 @@ const example = {
   "attachments": null,
   "executionType": null,
   "type": null,
+  "referenceConversations": null,
   "metadata": null,
 } satisfies ConversationUserMessage
 

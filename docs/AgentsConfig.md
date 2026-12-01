@@ -10,6 +10,9 @@ Name | Type
 `modelConfig` | [ModelConfig](ModelConfig.md)
 `supportAttachmentExt` | [Array&lt;AttachmentExtension&gt;](AttachmentExtension.md)
 `maxAttachmentCount` | number
+`conversationSchedule` | [ConversationScheduleConfig](ConversationScheduleConfig.md)
+`speech` | [AgentsSpeechConfig](AgentsSpeechConfig.md)
+`asrConfigId` | number
 `goal` | [AgentGoalConfig](AgentGoalConfig.md)
 
 ## Example
@@ -22,6 +25,9 @@ const example = {
   "modelConfig": null,
   "supportAttachmentExt": null,
   "maxAttachmentCount": null,
+  "conversationSchedule": null,
+  "speech": null,
+  "asrConfigId": null,
   "goal": null,
 } satisfies AgentsConfig
 

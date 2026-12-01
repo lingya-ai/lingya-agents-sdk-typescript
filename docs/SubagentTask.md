@@ -26,6 +26,7 @@ Name | Type
 `completedTime` | Date
 `lastUpdateTime` | Date
 `cancellable` | boolean
+`kind` | string
 
 ## Example
 
@@ -53,6 +54,7 @@ const example = {
   "completedTime": null,
   "lastUpdateTime": null,
   "cancellable": null,
+  "kind": null,
 } satisfies SubagentTask
 
 console.log(example)
