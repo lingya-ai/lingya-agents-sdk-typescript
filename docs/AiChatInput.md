@@ -16,6 +16,9 @@ Name | Type
 `referenceConversations` | [Array&lt;ConversationReferenceInput&gt;](ConversationReferenceInput.md)
 `conversationGroupId` | number
 `clientMessageId` | string
+`imageEditIntents` | [Array&lt;ImageEditIntentInput&gt;](ImageEditIntentInput.md)
+`clientTools` | [Array&lt;ClientToolDefinitionInput&gt;](ClientToolDefinitionInput.md)
+`clientContext` | [ClientContextInput](ClientContextInput.md)
 
 ## Example
 
@@ -33,6 +36,9 @@ const example = {
   "referenceConversations": null,
   "conversationGroupId": null,
   "clientMessageId": null,
+  "imageEditIntents": null,
+  "clientTools": null,
+  "clientContext": null,
 } satisfies AiChatInput
 
 console.log(example)

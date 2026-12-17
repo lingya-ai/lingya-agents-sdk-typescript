@@ -8,7 +8,7 @@ ToolExtension 的公开协议结构。 / Public contract for tool extension.
 Name | Type
 ------------ | -------------
 `category` | string
-`content` | [TaskProgressExtensionContent](TaskProgressExtensionContent.md)
+`content` | [Array&lt;KnowledgeCitation&gt;](KnowledgeCitation.md)
 `specialRender` | boolean
 `rawJson` | string
 

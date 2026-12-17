@@ -10,6 +10,7 @@ Name | Type
 `type` | string
 `query` | string
 `attachments` | [Array&lt;MediaAttachment&gt;](MediaAttachment.md)
+`imageEditIntents` | [Array&lt;ImageEditIntent&gt;](ImageEditIntent.md)
 `executionType` | string
 `createdTime` | Date
 `level` | string
@@ -32,6 +33,8 @@ Name | Type
 `serverNow` | Date
 `timeoutSeconds` | number
 `questionDetails` | string
+`callId` | string
+`arguments` | { [key: string]: any; }
 `steerMessageId` | string
 `referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
 `executionTimeMillis` | number
@@ -53,6 +56,7 @@ const example = {
   "type": null,
   "query": null,
   "attachments": null,
+  "imageEditIntents": null,
   "executionType": null,
   "createdTime": null,
   "level": null,
@@ -75,6 +79,8 @@ const example = {
   "serverNow": null,
   "timeoutSeconds": null,
   "questionDetails": null,
+  "callId": null,
+  "arguments": {baseRevision=v1, ops=[{op=replace, path=/amount, value=500}]},
   "steerMessageId": null,
   "referenceConversations": null,
   "executionTimeMillis": null,

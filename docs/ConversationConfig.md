@@ -9,6 +9,7 @@ Name | Type
 ------------ | -------------
 `lastChatModelSpec` | [ChatModelSpec](ChatModelSpec.md)
 `planMode` | boolean
+`imageToolsetCapabilities` | [ImageToolsetFrontendCapabilities](ImageToolsetFrontendCapabilities.md)
 
 ## Example
 
@@ -19,6 +20,7 @@ import type { ConversationConfig } from '@lingya-ai/agents-sdk'
 const example = {
   "lastChatModelSpec": null,
   "planMode": null,
+  "imageToolsetCapabilities": null,
 } satisfies ConversationConfig
 
 console.log(example)

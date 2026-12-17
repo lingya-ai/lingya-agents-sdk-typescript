@@ -10,6 +10,8 @@ Name | Type
 `previewFileId` | number
 `serverNow` | Date
 `approvalTimeoutAt` | Date
+`approved` | boolean
+`feedback` | string
 
 ## Example
 
@@ -21,6 +23,8 @@ const example = {
   "previewFileId": null,
   "serverNow": null,
   "approvalTimeoutAt": null,
+  "approved": null,
+  "feedback": null,
 } satisfies PlanApprovalExtensionContent
 
 console.log(example)

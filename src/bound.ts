@@ -3,7 +3,7 @@
 // These facades bind channelId once so application code cannot accidentally sign a
 // request for a channel that differs from the client configuration.
 
-import { ConfigurationApi as GeneratedConfigurationApi, ChatApi as GeneratedChatApi, ConversationsApi as GeneratedConversationsApi, SQLApi as GeneratedSQLApi, MessagesApi as GeneratedMessagesApi, EventsApi as GeneratedEventsApi, InteractionsApi as GeneratedInteractionsApi, FilesApi as GeneratedFilesApi, KnowledgeApi as GeneratedKnowledgeApi, WorkspaceApi as GeneratedWorkspaceApi, type GetAgentsConfigRequest, type GetConversationConfigRequest, type CreateChatRequest, type ContinueChatRequest, type DeleteConversationRequest, type GetConversationSummaryRequest, type StreamChatEventsRequest, type ProbeEventStreamRequest, type InterruptConversationRequest, type CompactConversationRequest, type GetConversationContextUsageRequest, type ListConversationsRequest, type ListActiveConversationsRequest, type ListUnreadConversationsRequest, type QueryConversationActivitiesRequest, type MarkConversationReadRequest, type GetConversationStatsRequest, type GetConversationTitleRequest, type UpdateConversationTitleRequest, type UpdateConversationStatusRequest, type GetSqlQueryResultRequest, type GetSqlQueryChartDataRequest, type ExportSqlQueryResultRequest, type ListConversationMessagesRequest, type GetConversationMessageRequest, type ListConversationAsyncTasksRequest, type SyncConversationAsyncTasksRequest, type GetConversationAsyncTaskRequest, type ListConversationSubagentsRequest, type SyncConversationSubagentsRequest, type GetConversationSubagentRequest, type CancelConversationSubagentRequest, type GetConversationSubagentResultRequest, type CancelQueuedMessageRequest, type UpdateQueuedMessageRequest, type GetChatEventsRequest, type GetChatEventsBatchRequest, type ApprovePlanRequest, type GetPlanStatusRequest, type GetUserInputStatusRequest, type AnswerUserInputRequest, type CreatePreSignedUploadRequest, type ConfirmPreSignedUploadRequest, type CreateFileByContentMd5Request, type FileExistsByContentMd5Request, type GetConversationFilePreviewRequest, type GetPlanIntermediateFilePreviewRequest, type GetCitationMetadataBatchRequest, type GetCitationMetadataRequest, type ListWorkspaceArtifactsRequest, type GetWorkspaceFilePreviewRequest, type CreateOpenApiTokenRequest, type ListConversationGroupsRequest, type CreateConversationGroupRequest, type RenameConversationGroupRequest, type DeleteConversationGroupRequest, type MoveConversationToGroupRequest, type SyncConversationMessagesRequest, type GetMessagePlanStatusRequest, type GetGoalRequest, type EditGoalRequest, type GetGoalHistoryRequest, type PauseGoalRequest, type ResumeGoalRequest, type ClearGoalRequest, type TranscribeSpeechRequest, type ListConversationSchedulesRequest, type GetConversationScheduleRequest, type UpdateConversationScheduleRequest, type ListConversationScheduleFiresRequest, type PauseConversationScheduleRequest, type ResumeConversationScheduleRequest, type CancelConversationScheduleRequest, type ListConversationReferenceCandidatesRequest, type GetConversationExecutionRequest, type GetCollaborationChildConversationRequest, type GetCollaborationChildEventsBatchRequest, type SyncCollaborationChildMessagesRequest, type ListWorkspaceFileVersionsRequest } from './apis';
+import { ConfigurationApi as GeneratedConfigurationApi, ChatApi as GeneratedChatApi, ConversationsApi as GeneratedConversationsApi, SQLApi as GeneratedSQLApi, MessagesApi as GeneratedMessagesApi, EventsApi as GeneratedEventsApi, InteractionsApi as GeneratedInteractionsApi, FilesApi as GeneratedFilesApi, KnowledgeApi as GeneratedKnowledgeApi, WorkspaceApi as GeneratedWorkspaceApi, type GetAgentsConfigRequest, type GetConversationConfigRequest, type CreateChatRequest, type ContinueChatRequest, type DeleteConversationRequest, type GetConversationSummaryRequest, type StreamChatEventsRequest, type ProbeEventStreamRequest, type InterruptConversationRequest, type CompactConversationRequest, type GetConversationContextUsageRequest, type ListConversationsRequest, type ListActiveConversationsRequest, type ListUnreadConversationsRequest, type QueryConversationActivitiesRequest, type MarkConversationReadRequest, type GetConversationStatsRequest, type GetConversationTitleRequest, type UpdateConversationTitleRequest, type UpdateConversationStatusRequest, type GetSqlQueryResultRequest, type GetSqlQueryChartDataRequest, type ExportSqlQueryResultRequest, type ListConversationMessagesRequest, type GetConversationMessageRequest, type ListConversationAsyncTasksRequest, type SyncConversationAsyncTasksRequest, type GetConversationAsyncTaskRequest, type ListConversationSubagentsRequest, type SyncConversationSubagentsRequest, type GetConversationSubagentRequest, type CancelConversationSubagentRequest, type GetConversationSubagentResultRequest, type CancelQueuedMessageRequest, type UpdateQueuedMessageRequest, type GetChatEventsRequest, type GetChatEventsBatchRequest, type ApprovePlanRequest, type GetPlanStatusRequest, type GetUserInputStatusRequest, type AnswerUserInputRequest, type CreatePreSignedUploadRequest, type ConfirmPreSignedUploadRequest, type CreateFileByContentMd5Request, type FileExistsByContentMd5Request, type GetConversationFilePreviewRequest, type GetPlanIntermediateFilePreviewRequest, type GetCitationMetadataBatchRequest, type GetCitationMetadataRequest, type ListWorkspaceArtifactsRequest, type GetWorkspaceFilePreviewRequest, type CreateOpenApiTokenRequest, type ListConversationGroupsRequest, type CreateConversationGroupRequest, type RenameConversationGroupRequest, type DeleteConversationGroupRequest, type MoveConversationToGroupRequest, type SyncConversationMessagesRequest, type GetMessagePlanStatusRequest, type GetGoalRequest, type EditGoalRequest, type GetGoalHistoryRequest, type PauseGoalRequest, type ResumeGoalRequest, type ClearGoalRequest, type TranscribeSpeechRequest, type ListConversationSchedulesRequest, type GetConversationScheduleRequest, type UpdateConversationScheduleRequest, type ListConversationScheduleFiresRequest, type PauseConversationScheduleRequest, type ResumeConversationScheduleRequest, type CancelConversationScheduleRequest, type ListConversationReferenceCandidatesRequest, type GetConversationExecutionRequest, type GetCollaborationChildConversationRequest, type GetCollaborationChildEventsBatchRequest, type SyncCollaborationChildMessagesRequest, type ListWorkspaceFileVersionsRequest, type GetClientToolStatusRequest, type SubmitClientToolResultRequest } from './apis';
 import { ChatStreamProbeEventFromJSON, type ChatStreamProbeEvent } from './models/ChatStreamProbeEvent';
 import { decodeAiChatBriefEvent, type AiChatBriefEvent } from './events';
 import { ApiError, execute, RequestScope, normalizeError, downloadResponse, type DownloadResponse, type RequestOptions } from './lifecycle';
@@ -248,6 +248,12 @@ export type SyncCollaborationChildMessagesOptions = Omit<SyncCollaborationChildM
 
 /** Query values and optional request headers that are not bound by the client. */
 export type ListWorkspaceFileVersionsOptions = Omit<ListWorkspaceFileVersionsRequest, 'channelId' | 'conversationId'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type GetClientToolStatusOptions = Omit<GetClientToolStatusRequest, 'channelId' | 'callId'> & RequestOptions;
+
+/** Query values and optional request headers that are not bound by the client. */
+export type SubmitClientToolResultOptions = Omit<SubmitClientToolResultRequest, 'channelId' | 'clientToolResultInput'> & RequestOptions;
 
 /** Generated APIs retained as an explicit compatibility escape hatch until 1.0. */
 export class AgentsLowLevelApis {
@@ -1073,6 +1079,27 @@ export class InteractionsApi {
      */
     public getMessagePlanStatus(conversationId: GetMessagePlanStatusRequest['conversationId'], messageId: GetMessagePlanStatusRequest['messageId'], options: GetMessagePlanStatusOptions = {}): ReturnType<GeneratedInteractionsApi['getMessagePlanStatus']> {
         return execute(options, signal => this.delegate.getMessagePlanStatus({ channelId: this.channelId, conversationId, messageId }, { signal }));
+    }
+
+    /**
+     * 查询客户端工具挂起状态 / Get client-tool call status
+     *
+     * @param callId - 等待执行的客户端工具调用 ID。 / Pending client-tool call ID.
+     * @param options - 查询参数与可选请求头。 / Query parameters and optional request headers.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public getClientToolStatus(callId: GetClientToolStatusRequest['callId'], options: GetClientToolStatusOptions): ReturnType<GeneratedInteractionsApi['getClientToolStatus']> {
+        return execute(options, signal => this.delegate.getClientToolStatus({ channelId: this.channelId, callId, conversationId: options.conversationId, messageId: options.messageId }, { signal }));
+    }
+
+    /**
+     * 提交客户端工具执行结果 / Submit client-tool execution result
+     *
+     * @param input - 提交客户端工具执行结果 / Submit client-tool execution result 的强类型请求体。 / Typed request body for submitClientToolResult.
+     * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
+     */
+    public submitClientToolResult(input: SubmitClientToolResultRequest['clientToolResultInput'], options: SubmitClientToolResultOptions = {}): ReturnType<GeneratedInteractionsApi['submitClientToolResult']> {
+        return execute(options, signal => this.delegate.submitClientToolResult({ channelId: this.channelId, clientToolResultInput: input }, { signal }));
     }
 
 }

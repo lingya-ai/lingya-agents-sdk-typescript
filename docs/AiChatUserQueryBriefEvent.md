@@ -10,6 +10,7 @@ Name | Type
 `type` | string
 `query` | string
 `attachments` | [Array&lt;MediaAttachment&gt;](MediaAttachment.md)
+`imageEditIntents` | [Array&lt;ImageEditIntent&gt;](ImageEditIntent.md)
 `executionType` | string
 `createdTime` | Date
 
@@ -23,6 +24,7 @@ const example = {
   "type": null,
   "query": null,
   "attachments": null,
+  "imageEditIntents": null,
   "executionType": null,
   "createdTime": null,
 } satisfies AiChatUserQueryBriefEvent

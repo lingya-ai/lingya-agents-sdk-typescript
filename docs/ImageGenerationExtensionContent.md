@@ -8,6 +8,9 @@ ImageGenerationExtensionContent 的公开协议结构。 / Public contract for i
 Name | Type
 ------------ | -------------
 `fileId` | number
+`fileIds` | Array&lt;number&gt;
+`items` | [Array&lt;GeneratedImageItemInfo&gt;](GeneratedImageItemInfo.md)
+`capabilities` | [ImageToolsetFrontendCapabilities](ImageToolsetFrontendCapabilities.md)
 
 ## Example
 
@@ -17,6 +20,9 @@ import type { ImageGenerationExtensionContent } from '@lingya-ai/agents-sdk'
 // TODO: Update the object below with actual values
 const example = {
   "fileId": null,
+  "fileIds": null,
+  "items": null,
+  "capabilities": null,
 } satisfies ImageGenerationExtensionContent
 
 console.log(example)

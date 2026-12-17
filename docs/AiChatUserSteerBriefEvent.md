@@ -12,6 +12,7 @@ Name | Type
 `query` | string
 `attachments` | [Array&lt;MediaAttachment&gt;](MediaAttachment.md)
 `referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
+`imageEditIntents` | [Array&lt;ImageEditIntent&gt;](ImageEditIntent.md)
 `executionType` | string
 `createdTime` | Date
 
@@ -27,6 +28,7 @@ const example = {
   "query": null,
   "attachments": null,
   "referenceConversations": null,
+  "imageEditIntents": null,
   "executionType": null,
   "createdTime": null,
 } satisfies AiChatUserSteerBriefEvent

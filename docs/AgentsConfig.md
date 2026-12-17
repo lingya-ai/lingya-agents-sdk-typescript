@@ -13,6 +13,7 @@ Name | Type
 `conversationSchedule` | [ConversationScheduleConfig](ConversationScheduleConfig.md)
 `speech` | [AgentsSpeechConfig](AgentsSpeechConfig.md)
 `asrConfigId` | number
+`imageToolsetCapabilities` | [ImageToolsetFrontendCapabilities](ImageToolsetFrontendCapabilities.md)
 `goal` | [AgentGoalConfig](AgentGoalConfig.md)
 
 ## Example
@@ -28,6 +29,7 @@ const example = {
   "conversationSchedule": null,
   "speech": null,
   "asrConfigId": null,
+  "imageToolsetCapabilities": null,
   "goal": null,
 } satisfies AgentsConfig
 
