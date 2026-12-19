@@ -16,6 +16,7 @@ Name | Type
 `supportImage` | boolean
 `supportVideo` | boolean
 `thinkingMode` | boolean
+`thinkingConfig` | [ThinkingCapabilityConfig](ThinkingCapabilityConfig.md)
 
 ## Example
 
@@ -33,6 +34,7 @@ const example = {
   "supportImage": null,
   "supportVideo": null,
   "thinkingMode": null,
+  "thinkingConfig": null,
 } satisfies ChatModelConfig
 
 console.log(example)

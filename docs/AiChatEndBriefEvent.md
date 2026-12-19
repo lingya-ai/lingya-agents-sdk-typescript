@@ -9,7 +9,7 @@ Name | Type
 ------------ | -------------
 `type` | string
 `executionTimeMillis` | number
-`totalUsage` | [Usage](Usage.md)
+`totalUsage` | [EventUsage](EventUsage.md)
 `messageContextUsageRatio` | number
 `contextWindowUsage` | [ConversationContextUsage](ConversationContextUsage.md)
 `artifacts` | [Array&lt;ArtifactInfo&gt;](ArtifactInfo.md)

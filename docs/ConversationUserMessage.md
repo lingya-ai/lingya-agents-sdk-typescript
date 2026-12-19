@@ -13,6 +13,7 @@ Name | Type
 `executionType` | string
 `type` | string
 `referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
+`imageEditIntents` | [Array&lt;ImageEditIntent&gt;](ImageEditIntent.md)
 `metadata` | { [key: string]: any; }
 
 ## Example
@@ -28,6 +29,7 @@ const example = {
   "executionType": null,
   "type": null,
   "referenceConversations": null,
+  "imageEditIntents": null,
   "metadata": null,
 } satisfies ConversationUserMessage
 

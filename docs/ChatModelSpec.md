@@ -10,6 +10,7 @@ Name | Type
 `keyGroupId` | number
 `model` | string
 `thinking` | boolean
+`thinkingLevel` | [ThinkingLevel](ThinkingLevel.md)
 `stopSequences` | Array&lt;string&gt;
 `temperature` | number
 `maxTokens` | number
@@ -28,6 +29,7 @@ const example = {
   "keyGroupId": null,
   "model": null,
   "thinking": null,
+  "thinkingLevel": null,
   "stopSequences": null,
   "temperature": null,
   "maxTokens": null,

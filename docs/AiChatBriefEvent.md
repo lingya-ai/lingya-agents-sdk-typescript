@@ -38,7 +38,7 @@ Name | Type
 `steerMessageId` | string
 `referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
 `executionTimeMillis` | number
-`totalUsage` | [Usage](Usage.md)
+`totalUsage` | [EventUsage](EventUsage.md)
 `messageContextUsageRatio` | number
 `contextWindowUsage` | [ConversationContextUsage](ConversationContextUsage.md)
 `artifacts` | [Array&lt;ArtifactInfo&gt;](ArtifactInfo.md)

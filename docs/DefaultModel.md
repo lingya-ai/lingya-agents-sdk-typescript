@@ -9,6 +9,8 @@ Name | Type
 ------------ | -------------
 `keyGroupId` | number
 `model` | string
+`thinking` | boolean
+`thinkingLevel` | [ThinkingLevel](ThinkingLevel.md)
 
 ## Example
 
@@ -19,6 +21,8 @@ import type { DefaultModel } from '@lingya-ai/agents-sdk'
 const example = {
   "keyGroupId": null,
   "model": null,
+  "thinking": null,
+  "thinkingLevel": null,
 } satisfies DefaultModel
 
 console.log(example)

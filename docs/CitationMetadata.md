@@ -11,6 +11,7 @@ Name | Type
 `referenceId` | number
 `title` | string
 `description` | string
+`sourceDeleted` | boolean
 
 ## Example
 
@@ -23,6 +24,7 @@ const example = {
   "referenceId": null,
   "title": null,
   "description": null,
+  "sourceDeleted": null,
 } satisfies CitationMetadata
 
 console.log(example)

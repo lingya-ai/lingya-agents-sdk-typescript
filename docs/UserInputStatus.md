@@ -10,7 +10,7 @@ Name | Type
 `pending` | boolean
 `question` | string
 `questionDetails` | string
-`options` | Array&lt;string&gt;
+`options` | [Array&lt;AskUserQuestionOption&gt;](AskUserQuestionOption.md)
 `multiple` | boolean
 
 ## Example

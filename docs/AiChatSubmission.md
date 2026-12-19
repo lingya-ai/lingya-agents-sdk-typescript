@@ -11,6 +11,8 @@ Name | Type
 `messageId` | string
 `disposition` | string
 `status` | string
+`placement` | string
+`parentMessageId` | string
 
 ## Example
 
@@ -23,6 +25,8 @@ const example = {
   "messageId": null,
   "disposition": null,
   "status": null,
+  "placement": null,
+  "parentMessageId": null,
 } satisfies AiChatSubmission
 
 console.log(example)
