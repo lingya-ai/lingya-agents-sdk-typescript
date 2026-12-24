@@ -19,6 +19,7 @@ Name | Type
 `imageEditIntents` | [Array&lt;ImageEditIntentInput&gt;](ImageEditIntentInput.md)
 `clientTools` | [Array&lt;ClientToolDefinitionInput&gt;](ClientToolDefinitionInput.md)
 `clientContext` | [ClientContextInput](ClientContextInput.md)
+`placement` | [AgentMessagePlacementIntent](AgentMessagePlacementIntent.md)
 
 ## Example
 
@@ -39,6 +40,7 @@ const example = {
   "imageEditIntents": null,
   "clientTools": null,
   "clientContext": null,
+  "placement": null,
 } satisfies AiChatInput
 
 console.log(example)

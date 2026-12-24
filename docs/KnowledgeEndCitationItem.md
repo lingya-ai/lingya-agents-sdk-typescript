@@ -1,27 +1,31 @@
 
-# SubchunkMatch
+# KnowledgeEndCitationItem
 
-SubchunkMatch 的公开协议结构。 / Public contract for subchunk match.
+KnowledgeEndCitationItem 的公开协议结构。 / Public contract for knowledge end citation item.
 
 ## Properties
 
 Name | Type
 ------------ | -------------
-`id` | number
-`score` | number
 `type` | string
+`referenceId` | number
+`documentId` | number
+`knowledgeBaseId` | number
+`versionId` | number
 
 ## Example
 
 ```typescript
-import type { SubchunkMatch } from '@lingya-ai/agents-sdk'
+import type { KnowledgeEndCitationItem } from '@lingya-ai/agents-sdk'
 
 // TODO: Update the object below with actual values
 const example = {
-  "id": null,
-  "score": null,
   "type": null,
-} satisfies SubchunkMatch
+  "referenceId": null,
+  "documentId": null,
+  "knowledgeBaseId": null,
+  "versionId": null,
+} satisfies KnowledgeEndCitationItem
 
 console.log(example)
 
@@ -30,7 +34,7 @@ const exampleJSON: string = JSON.stringify(example)
 console.log(exampleJSON)
 
 // Parse the JSON string back to an object
-const exampleParsed = JSON.parse(exampleJSON) as SubchunkMatch
+const exampleParsed = JSON.parse(exampleJSON) as KnowledgeEndCitationItem
 console.log(exampleParsed)
 ```
 

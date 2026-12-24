@@ -44,6 +44,9 @@ Name | Type
 `artifacts` | [Array&lt;ArtifactInfo&gt;](ArtifactInfo.md)
 `nonFileArtifacts` | [Array&lt;WorkspaceNonFileArtifact&gt;](WorkspaceNonFileArtifact.md)
 `conflictPaths` | Array&lt;string&gt;
+`knowledgeCitations` | [Array&lt;KnowledgeEndCitationItem&gt;](KnowledgeEndCitationItem.md)
+`citationValidationStatus` | string
+`invalidCitationCount` | number
 `rawJson` | string
 
 ## Example
@@ -90,6 +93,9 @@ const example = {
   "artifacts": null,
   "nonFileArtifacts": null,
   "conflictPaths": null,
+  "knowledgeCitations": null,
+  "citationValidationStatus": null,
+  "invalidCitationCount": null,
   "rawJson": null,
 } satisfies AiChatBriefEvent
 

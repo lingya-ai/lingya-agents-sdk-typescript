@@ -19,6 +19,7 @@ Name | Type
 `activeUsageRatio` | number
 `requiredUsageRatio` | number
 `calculationSource` | string
+`providerConfirmedInputTokens` | number
 
 ## Example
 
@@ -39,6 +40,7 @@ const example = {
   "activeUsageRatio": null,
   "requiredUsageRatio": null,
   "calculationSource": null,
+  "providerConfirmedInputTokens": null,
 } satisfies ConversationContextUsage
 
 console.log(example)

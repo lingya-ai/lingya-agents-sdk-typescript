@@ -9,9 +9,6 @@ Name | Type
 ------------ | -------------
 `type` | string
 `chunkId` | number
-`fromSubchunk` | boolean
-`mainChunkScore` | number
-`matchedSubchunks` | [Array&lt;SubchunkMatch&gt;](SubchunkMatch.md)
 `score` | number
 `source` | string
 `referenceId` | number
@@ -25,9 +22,6 @@ import type { ChunkKnowledgeCitation } from '@lingya-ai/agents-sdk'
 const example = {
   "type": null,
   "chunkId": null,
-  "fromSubchunk": null,
-  "mainChunkScore": null,
-  "matchedSubchunks": null,
   "score": null,
   "source": null,
   "referenceId": null,

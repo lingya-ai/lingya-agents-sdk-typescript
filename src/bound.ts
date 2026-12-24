@@ -819,7 +819,7 @@ export class MessagesApi {
      * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
      */
     public listConversationMessages(conversationId: ListConversationMessagesRequest['conversationId'], options: ListConversationMessagesOptions = {}): ReturnType<GeneratedMessagesApi['listConversationMessages']> {
-        return execute(options, signal => this.delegate.listConversationMessages({ channelId: this.channelId, conversationId, current: options.current, size: options.size, orderBy: options.orderBy, orderDirection: options.orderDirection, orderNullHandling: options.orderNullHandling, keyword: options.keyword }, { signal }));
+        return execute(options, signal => this.delegate.listConversationMessages({ channelId: this.channelId, conversationId, current: options.current, size: options.size, orderBy: options.orderBy, orderDirection: options.orderDirection, orderNullHandling: options.orderNullHandling, keyword: options.keyword, hideInlinedSteering: options.hideInlinedSteering }, { signal }));
     }
 
     /**
@@ -964,7 +964,7 @@ export class MessagesApi {
      * @returns 契约定义的强类型响应。 / The typed response defined by the contract.
      */
     public getCollaborationChildConversation(conversationId: GetCollaborationChildConversationRequest['conversationId'], childConversationId: GetCollaborationChildConversationRequest['childConversationId'], options: GetCollaborationChildConversationOptions = {}): ReturnType<GeneratedMessagesApi['getCollaborationChildConversation']> {
-        return execute(options, signal => this.delegate.getCollaborationChildConversation({ channelId: this.channelId, conversationId, childConversationId, current: options.current, size: options.size, orderBy: options.orderBy, orderDirection: options.orderDirection, orderNullHandling: options.orderNullHandling, keyword: options.keyword }, { signal }));
+        return execute(options, signal => this.delegate.getCollaborationChildConversation({ channelId: this.channelId, conversationId, childConversationId, current: options.current, size: options.size, orderBy: options.orderBy, orderDirection: options.orderDirection, orderNullHandling: options.orderNullHandling, keyword: options.keyword, hideInlinedSteering: options.hideInlinedSteering }, { signal }));
     }
 
     /**
