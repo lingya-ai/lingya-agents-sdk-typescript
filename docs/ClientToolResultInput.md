@@ -14,6 +14,7 @@ Name | Type
 `output` | { [key: string]: any; }
 `errorMessage` | string
 `updatedContext` | [ClientContextInput](ClientContextInput.md)
+`updatedTools` | [Array&lt;ClientToolDefinitionInput&gt;](ClientToolDefinitionInput.md)
 
 ## Example
 
@@ -29,6 +30,7 @@ const example = {
   "output": {applied=[/amount], currentRevision=v2},
   "errorMessage": null,
   "updatedContext": null,
+  "updatedTools": null,
 } satisfies ClientToolResultInput
 
 console.log(example)
