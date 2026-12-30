@@ -45,6 +45,7 @@ export * from './AsyncTaskPage';
 export * from './AttachmentExtension';
 export * from './BooleanChartColumn';
 export * from './CancelConversationScheduleInput';
+export * from './ChartBoxplotColumns';
 export * from './ChartColumnData';
 export * from './ChartNumberFormat';
 export * from './ChartQualitySummary';

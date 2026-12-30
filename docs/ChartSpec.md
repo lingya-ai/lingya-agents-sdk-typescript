@@ -18,6 +18,18 @@ Name | Type
 `legend` | boolean
 `dataZoom` | string
 `nullPolicy` | string
+`xColumn` | string
+`xAxisType` | string
+`xNumberFormat` | [ChartNumberFormat](ChartNumberFormat.md)
+`yColumn` | string
+`groupColumn` | string
+`sizeColumn` | string
+`labelColumn` | string
+`boxplotMode` | string
+`boxplotColumns` | [ChartBoxplotColumns](ChartBoxplotColumns.md)
+`sourceColumn` | string
+`targetColumn` | string
+`funnelSort` | string
 
 ## Example
 
@@ -37,6 +49,18 @@ const example = {
   "legend": null,
   "dataZoom": null,
   "nullPolicy": null,
+  "xColumn": null,
+  "xAxisType": null,
+  "xNumberFormat": null,
+  "yColumn": null,
+  "groupColumn": null,
+  "sizeColumn": null,
+  "labelColumn": null,
+  "boxplotMode": null,
+  "boxplotColumns": null,
+  "sourceColumn": null,
+  "targetColumn": null,
+  "funnelSort": null,
 } satisfies ChartSpec
 
 console.log(example)
