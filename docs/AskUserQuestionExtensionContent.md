@@ -9,6 +9,7 @@ Name | Type
 ------------ | -------------
 `selectedOptions` | Array&lt;string&gt;
 `customInput` | string
+`answers` | [Array&lt;AskUserQuestionItemAnswer&gt;](AskUserQuestionItemAnswer.md)
 
 ## Example
 
@@ -19,6 +20,7 @@ import type { AskUserQuestionExtensionContent } from '@lingya-ai/agents-sdk'
 const example = {
   "selectedOptions": null,
   "customInput": null,
+  "answers": null,
 } satisfies AskUserQuestionExtensionContent
 
 console.log(example)

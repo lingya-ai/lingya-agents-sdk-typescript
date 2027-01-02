@@ -14,6 +14,9 @@ Name | Type
 `type` | string
 `referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
 `imageEditIntents` | [Array&lt;ImageEditIntent&gt;](ImageEditIntent.md)
+`elementAnnotations` | [Array&lt;ElementAnnotation&gt;](ElementAnnotation.md)
+`selectedSkills` | [Array&lt;SelectedSkillView&gt;](SelectedSkillView.md)
+`turnMode` | [UserMessageTurnMode](UserMessageTurnMode.md)
 `metadata` | { [key: string]: any; }
 
 ## Example
@@ -30,6 +33,9 @@ const example = {
   "type": null,
   "referenceConversations": null,
   "imageEditIntents": null,
+  "elementAnnotations": null,
+  "selectedSkills": null,
+  "turnMode": null,
   "metadata": null,
 } satisfies ConversationUserMessage
 

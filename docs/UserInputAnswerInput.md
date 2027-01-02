@@ -12,6 +12,7 @@ Name | Type
 `questionId` | string
 `selectedOptions` | Array&lt;string&gt;
 `customInput` | string
+`answers` | [Array&lt;AskUserQuestionItemAnswer&gt;](AskUserQuestionItemAnswer.md)
 
 ## Example
 
@@ -25,6 +26,7 @@ const example = {
   "questionId": null,
   "selectedOptions": null,
   "customInput": null,
+  "answers": null,
 } satisfies UserInputAnswerInput
 
 console.log(example)

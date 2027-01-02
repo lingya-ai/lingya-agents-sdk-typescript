@@ -10,7 +10,11 @@ Name | Type
 `type` | string
 `query` | string
 `attachments` | [Array&lt;MediaAttachment&gt;](MediaAttachment.md)
+`referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
 `imageEditIntents` | [Array&lt;ImageEditIntent&gt;](ImageEditIntent.md)
+`elementAnnotations` | [Array&lt;ElementAnnotation&gt;](ElementAnnotation.md)
+`selectedSkills` | [Array&lt;SelectedSkillView&gt;](SelectedSkillView.md)
+`turnMode` | [UserMessageTurnMode](UserMessageTurnMode.md)
 `executionType` | string
 `createdTime` | Date
 
@@ -24,7 +28,11 @@ const example = {
   "type": null,
   "query": null,
   "attachments": null,
+  "referenceConversations": null,
   "imageEditIntents": null,
+  "elementAnnotations": null,
+  "selectedSkills": null,
+  "turnMode": null,
   "executionType": null,
   "createdTime": null,
 } satisfies AiChatUserQueryBriefEvent

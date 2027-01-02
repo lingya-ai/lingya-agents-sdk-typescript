@@ -20,6 +20,9 @@ Name | Type
 `clientTools` | [Array&lt;ClientToolDefinitionInput&gt;](ClientToolDefinitionInput.md)
 `clientContext` | [ClientContextInput](ClientContextInput.md)
 `placement` | [AgentMessagePlacementIntent](AgentMessagePlacementIntent.md)
+`elementAnnotations` | [Array&lt;ElementAnnotationInput&gt;](ElementAnnotationInput.md)
+`selectedSkills` | [Array&lt;SelectedSkillInput&gt;](SelectedSkillInput.md)
+`planApprovalResume` | [PlanApprovalResumeInput](PlanApprovalResumeInput.md)
 
 ## Example
 
@@ -41,6 +44,9 @@ const example = {
   "clientTools": null,
   "clientContext": null,
   "placement": null,
+  "elementAnnotations": null,
+  "selectedSkills": null,
+  "planApprovalResume": null,
 } satisfies AiChatInput
 
 console.log(example)

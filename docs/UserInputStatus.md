@@ -12,6 +12,7 @@ Name | Type
 `questionDetails` | string
 `options` | [Array&lt;AskUserQuestionOption&gt;](AskUserQuestionOption.md)
 `multiple` | boolean
+`questions` | [Array&lt;AskUserQuestionItem&gt;](AskUserQuestionItem.md)
 
 ## Example
 
@@ -25,6 +26,7 @@ const example = {
   "questionDetails": null,
   "options": null,
   "multiple": null,
+  "questions": null,
 } satisfies UserInputStatus
 
 console.log(example)

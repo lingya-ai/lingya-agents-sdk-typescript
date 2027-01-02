@@ -10,7 +10,11 @@ Name | Type
 `type` | string
 `query` | string
 `attachments` | [Array&lt;MediaAttachment&gt;](MediaAttachment.md)
+`referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
 `imageEditIntents` | [Array&lt;ImageEditIntent&gt;](ImageEditIntent.md)
+`elementAnnotations` | [Array&lt;ElementAnnotation&gt;](ElementAnnotation.md)
+`selectedSkills` | [Array&lt;SelectedSkillView&gt;](SelectedSkillView.md)
+`turnMode` | [UserMessageTurnMode](UserMessageTurnMode.md)
 `executionType` | string
 `createdTime` | Date
 `level` | string
@@ -33,10 +37,10 @@ Name | Type
 `serverNow` | Date
 `timeoutSeconds` | number
 `questionDetails` | string
+`questions` | [Array&lt;AskUserQuestionItem&gt;](AskUserQuestionItem.md)
 `callId` | string
 `arguments` | { [key: string]: any; }
 `steerMessageId` | string
-`referenceConversations` | [Array&lt;ConversationReference&gt;](ConversationReference.md)
 `executionTimeMillis` | number
 `totalUsage` | [EventUsage](EventUsage.md)
 `messageContextUsageRatio` | number
@@ -59,7 +63,11 @@ const example = {
   "type": null,
   "query": null,
   "attachments": null,
+  "referenceConversations": null,
   "imageEditIntents": null,
+  "elementAnnotations": null,
+  "selectedSkills": null,
+  "turnMode": null,
   "executionType": null,
   "createdTime": null,
   "level": null,
@@ -82,10 +90,10 @@ const example = {
   "serverNow": null,
   "timeoutSeconds": null,
   "questionDetails": null,
+  "questions": null,
   "callId": null,
   "arguments": {baseRevision=v1, ops=[{op=replace, path=/amount, value=500}]},
   "steerMessageId": null,
-  "referenceConversations": null,
   "executionTimeMillis": null,
   "totalUsage": null,
   "messageContextUsageRatio": null,

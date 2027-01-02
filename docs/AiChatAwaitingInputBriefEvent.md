@@ -17,6 +17,7 @@ Name | Type
 `serverNow` | Date
 `timeoutSeconds` | number
 `questionDetails` | string
+`questions` | [Array&lt;AskUserQuestionItem&gt;](AskUserQuestionItem.md)
 
 ## Example
 
@@ -35,6 +36,7 @@ const example = {
   "serverNow": null,
   "timeoutSeconds": null,
   "questionDetails": null,
+  "questions": null,
 } satisfies AiChatAwaitingInputBriefEvent
 
 console.log(example)

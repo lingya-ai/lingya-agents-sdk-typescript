@@ -8,6 +8,8 @@ PlanApprovalResult 的公开协议结构。 / Public contract for plan approval 
 Name | Type
 ------------ | -------------
 `success` | boolean
+`requiresContinuation` | boolean
+`message` | string
 
 ## Example
 
@@ -17,6 +19,8 @@ import type { PlanApprovalResult } from '@lingya-ai/agents-sdk'
 // TODO: Update the object below with actual values
 const example = {
   "success": null,
+  "requiresContinuation": null,
+  "message": null,
 } satisfies PlanApprovalResult
 
 console.log(example)
